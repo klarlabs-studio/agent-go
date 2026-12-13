@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/storage-dynamodb
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/aws/aws-sdk-go-v2 v1.47.5

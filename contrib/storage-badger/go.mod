@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/storage-badger
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/dgraph-io/badger/v4 v4.9.6

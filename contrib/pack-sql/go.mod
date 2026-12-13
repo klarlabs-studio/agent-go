@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-sql
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/go-sql-driver/mysql v1.10.1

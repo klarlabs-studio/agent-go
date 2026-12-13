@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-jira
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/felixgeelhaar/jirasdk v1.9.0

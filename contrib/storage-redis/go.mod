@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/storage-redis
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/alicebob/miniredis/v2 v2.37.0

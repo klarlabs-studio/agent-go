@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-markdown
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/yuin/goldmark v1.8.6
