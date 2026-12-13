@@ -1,4 +1,4 @@
 go.klarlabs.de/agent v0.16.2 h1:lTebdr1tYQNiTlSfr0JgWhUTxFHypQ+h/KLHrB1veVk=
 go.klarlabs.de/agent v0.16.2/go.mod h1:NVSNu6Y6Dz8+VvmS2cKRZKCNRfM4pzFOr4yaOFIWhgI=
-golang.org/x/crypto v0.58.0 h1:COkYLr4k7nDI4r6QtMML2AfzeIswWHAJthLS6K/M/54=
-golang.org/x/crypto v0.58.0/go.mod h1:Xh+kl5A+M0gMiWDytH2Hhr5Z7WbNCpv/eB/EFgfSk+w=
+golang.org/x/crypto v0.60.0 h1:ZZMKc4TJTB73XU6H3cfAlI5bOWTnn47DUwAop52Vv/I=
+golang.org/x/crypto v0.60.0/go.mod h1:NhOHI5RBk/SM9yMD4GtHS6kNo+dnvAWYDXffMinM6+U=

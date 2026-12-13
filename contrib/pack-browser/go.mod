@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-browser
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/chromedp/cdproto v0.158.6

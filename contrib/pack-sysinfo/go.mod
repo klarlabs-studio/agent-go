@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-sysinfo
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/shirou/gopsutil/v3 v3.24.5

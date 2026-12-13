@@ -2,7 +2,7 @@ module go.klarlabs.de/agent
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/google/uuid v1.6.0

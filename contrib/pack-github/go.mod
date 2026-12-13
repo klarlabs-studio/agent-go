@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-github
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/google/go-github/v68 v68.0.0

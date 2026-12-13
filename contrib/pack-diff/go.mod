@@ -2,7 +2,7 @@ module go.klarlabs.de/agent/contrib/pack-diff
 
 go 1.26.2
 
-toolchain go1.26.10
+toolchain go1.26.12
 
 require (
 	github.com/sergi/go-diff v1.4.0
