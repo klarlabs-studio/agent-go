@@ -9,4 +9,4 @@ require (
 	go.klarlabs.de/agent v0.16.2
 )
 
-require golang.org/x/sys v0.49.0 // indirect
+require golang.org/x/sys v0.50.0 // indirect
