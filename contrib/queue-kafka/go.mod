@@ -10,9 +10,10 @@ require (
 )
 
 require (
-	github.com/klauspost/compress v1.20.3 // indirect
+	github.com/klauspost/compress v1.20.4 // indirect
 	github.com/pierrec/lz4/v4 v4.1.33 // indirect
 	github.com/stretchr/testify v1.12.1 // indirect
 	github.com/xdg-go/scram v1.2.0 // indirect
 	golang.org/x/net v0.64.0 // indirect
+	golang.org/x/text v0.45.0 // indirect
 )
